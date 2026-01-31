@@ -1,0 +1,155 @@
+
+
+0: 28-01-2026 00:00:00
+Script: Current Script: step1
+Description: Description for step1
+Log: Success
+Action: Next
+
+-------------------------------------
+
+
+
+1: 28-01-2026 00:00:00
+Script: Current Script: step2
+Description: Description for step2
+Log: 
+Step_1.1 Error bayza mot  
+Step_1.3 ERROR bayza mot  
+Step_1.4 error bayza mot 
+Action: Skip
+
+-------------------------------------
+
+
+
+2: 28-01-2026 00:00:00
+Script: Current Script: step3
+Description: Description for step3
+Log: Success
+Action: Next
+
+-------------------------------------
+
+
+
+0: 28-01-2026 15:26:50
+Script: Current Script: step1
+Description: Description for step1
+Log: Success
+Action: Next
+
+-------------------------------------
+
+
+
+1: 28-01-2026 15:26:52
+Script: Current Script: step2
+Description: Description for step2
+Log: 
+Step_1.1 Error bayza mot  
+Step_1.3 ERROR bayza mot  
+Step_1.4 ror bayza mot 
+Action: Skip
+
+-------------------------------------
+
+
+
+2: 28-01-2026 15:26:56
+Script: Current Script: step3
+Description: Description for step3
+Log: Success
+
+
+0: Wednesday 28-01-2026 15:28:48
+Script: Current Script: step1
+Description: Description for step1
+Log: Success
+Action: Next
+
+-------------------------------------
+
+
+
+1: Wednesday 28-01-2026 15:28:50
+Script: Current Script: step2
+Description: Description for step2
+Log: 
+Step_1.1 Error bayza mot  
+Step_1.3 ERROR bayza mot  
+Step_1.4 error bayza mot 
+Action: Skip
+
+-------------------------------------
+
+
+
+2: Wednesday 28-01-2026 15:28:52
+Script: Current Script: step3
+Description: Description for step3
+Log: Success
+
+
+0: Wednesday 28-01-2026 15:48:34
+Script: Current Script: step1
+Description: Description for step1
+Log: Success
+Action: Next
+
+-------------------------------------
+
+
+
+1: Wednesday 28-01-2026 15:48:41
+Script: Current Script: step2
+Description: Description for step2
+Log: 
+Step_1.1 Error bayza mot  
+Step_1.3 ERROR bayza mot  
+Step_1.4 error bayza mot 
+Action: Skip
+
+-------------------------------------
+
+
+
+2: Wednesday 28-01-2026 15:48:50
+Script: Current Script: step3
+Description: Description for step3
+Log: Success
+Action: Next
+
+-------------------------------------
+
+
+
+3: Wednesday 28-01-2026 15:48:53
+Script: Current Script: step4
+Description: Description for step4
+Log: Success
+
+
+0: Wednesday 28-01-2026 15:51:02
+Script: Current Script: step1
+Description: Description for step1
+Log: Success
+
+
+0: Wednesday 28-01-2026 16:14:10
+Script: Current Script: step1
+Description: Description for step1
+Log: Success
+Action: Next
+
+-------------------------------------
+
+
+
+1: Wednesday 28-01-2026 16:14:14
+Script: Current Script: step2
+Description: Description for step2
+Log: 
+Step_1.1 Error bayza mot  
+Step_1.3 ERROR bayza mot  
+Step_1.4 error bayza mot 

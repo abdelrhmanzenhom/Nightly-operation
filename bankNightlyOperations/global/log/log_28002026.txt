@@ -1,0 +1,29 @@
+
+
+0
+Script: Current Script: step1
+Description: Description for step1
+Log: Success
+Action: Next
+
+-------------------------------------
+
+
+
+1
+Script: Current Script: step2
+Description: Description for step2
+Log: 
+Step_1.1 Error bayza mot  
+Step_1.3 ERROR bayza mot  
+Step_1.4 error bayza mot 
+Action: Skip
+
+-------------------------------------
+
+
+
+2
+Script: Current Script: step3
+Description: Description for step3
+Log: Success
